@@ -1,6 +1,4 @@
 <div align=center>
-!!! SIGN MY TREE !!!
-https://decomytree.net/t/cczwrhtv
 <br>
 <br>
 <br>
